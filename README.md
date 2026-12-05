@@ -6,4 +6,6 @@ Entry for [One Pan, One Perfect Omelette](https://make.fun/bounty/u-rainaaprilia
 
 # One Pan, One Perfect Omelette
 
-A one-line text entry: a Python program that writes the entry text to /output/entry.txt.
+A complete omelette recipe as plain text: exact amounts for eggs, fillings and extras, step-by-step cooking with times and heat, two variation ideas, and three tips for a fluffy, golden omelette that never turns rubbery.
+
+The program writes the entry to `/output/entry.txt`.
